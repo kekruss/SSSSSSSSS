@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — DesignStudio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <div class="logo header__logo">
+                <span class="logo__icon">◆</span>
+                <span class="logo__text">DesignStudio</span>
+            </div>
+            <nav class="nav header__nav">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a class="nav__link" href="index.html">Главная</a>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link" href="about.html">О нас</a>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link nav__link_active" href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+            <button class="button button_size_s header__button">Заказать</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="page-header__container">
+                <h1 class="page-header__title">Свяжитесь с нами</h1>
+                <p class="page-header__breadcrumbs">
+                    <a class="page-header__link" href="index.html">Главная</a>
+                    <span class="page-header__separator">/</span>
+                    <span class="page-header__current">Контакты</span>
+                </p>
+            </div>
+        </section>
+
+        <section class="contacts section section_view_light">
+            <div class="section__container">
+                <div class="contacts__grid">
+                    <div class="contacts__info">
+                        <h2 class="contacts__title">Контактная информация</h2>
+                        
+                        <div class="contact-item contacts__item">
+                            <div class="contact-item__icon">📍</div>
+                            <div class="contact-item__content">
+                                <h3 class="contact-item__label">Адрес</h3>
+                                <p class="contact-item__value">Москва, ул. Дизайнерская, 15, офис 402</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item contacts__item">
+                            <div class="contact-item__icon">📞</div>
+                            <div class="contact-item__content">
+                                <h3 class="contact-item__label">Телефон</h3>
+                                <p class="contact-item__value">+7 (999) 123-45-67</p>
+                                <p class="contact-item__note">Пн-Пт с 10:00 до 19:00</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item contacts__item">
+                            <div class="contact-item__icon">✉️</div>
+                            <div class="contact-item__content">
+                                <h3 class="contact-item__label">Email</h3>
+                                <p class="contact-item__value">info@designstudio.ru</p>
+                                <p class="contact-item__note">Ответим в течение 2 часов</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contacts__social">
+                            <h3 class="contacts__subtitle">Мы в соцсетях</h3>
+                            <div class="social">
+                                <a class="social__link social__link_view_vk" href="#">ВКонтакте</a>
+                                <a class="social__link social__link_view_tg" href="#">Telegram</a>
+                                <a class="social__link social__link_view_ig" href="#">Instagram</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contacts__form-wrapper">
+                        <h2 class="contacts__title">Напишите нам</h2>
+                        <form class="form contacts__form">
+                            <div class="form__group">
+                                <label class="form__label">Ваше имя</label>
+                                <input class="form__input" type="text" placeholder="Иван Иванов">
+                            </div>
+                            <div class="form__group">
+                                <label class="form__label">Email</label>
+                                <input class="form__input" type="email" placeholder="ivan@example.com">
+                            </div>
+                            <div class="form__group">
+                                <label class="form__label">Телефон</label>
+                                <input class="form__input" type="tel" placeholder="+7 (999) 000-00-00">
+                            </div>
+                            <div class="form__group">
+                                <label class="form__label">Тип проекта</label>
+                                <select class="form__select">
+                                    <option>Брендинг</option>
+                                    <option>Веб-дизайн</option>
+                                    <option>Мобильное приложение</option>
+                                    <option>Другое</option>
+                                </select>
+                            </div>
+                            <div class="form__group form__group_size_full">
+                                <label class="form__label">Описание проекта</label>
+                                <textarea class="form__textarea" rows="5" placeholder="Расскажите о вашем проекте..."></textarea>
+                            </div>
+                            <div class="form__group form__group_size_full">
+                                <label class="form__checkbox">
+                                    <input class="form__checkbox-input" type="checkbox">
+                                    <span class="form__checkbox-text">Согласен на обработку персональных данных</span>
+                                </label>
+                            </div>
+                            <button class="button button_view_primary form__submit" type="submit">Отправить заявку</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="map section">
+            <div class="section__container">
+                <h2 class="section__title">Как нас найти</h2>
+                <div class="map__container">
+                    <div class="map__placeholder">
+                        <span class="map__text">Карта проезда</span>
+                        <span class="map__address">Москва, ул. Дизайнерская, 15</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq section section_view_light">
+            <div class="section__container">
+                <h2 class="section__title">Частые вопросы</h2>
+                <div class="faq__list">
+                    <div class="faq__item">
+                        <h3 class="faq__question">Сколько стоит разработка дизайна?</h3>
+                        <p class="faq__answer">Стоимость зависит от сложности проекта. Базовый логотип — от 50 000 ₽, сайт — от 150 000 ₽, фирменный стиль — от 200 000 ₽.</p>
+                    </div>
+                    <div class="faq__item">
+                        <h3 class="faq__question">Какой у вас процесс работы?</h3>
+                        <p class="faq__answer">Анализ → Концепция → Дизайн → Верстка → Тестирование. На каждом этапе согласовываем результаты с вами.</p>
+                    </div>
+                    <div class="faq__item">
+                        <h3 class="faq__question">Работаете ли вы с заказчиками из других городов?</h3>
+                        <p class="faq__answer">Да, 70% наших клиентов из других городов. Все этапы работы проводим удаленно через Zoom и Figma.</p>
+                    </div>
+                    <div class="faq__item">
+                        <h3 class="faq__question">Предоставляете ли вы исходники?</h3>
+                        <p class="faq__answer">Да, после оплаты проекта передаем все исходные файлы в форматах AI, PSD, Figma.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__section">
+                <div class="logo footer__logo">
+                    <span class="logo__icon">◆</span>
+                    <span class="logo__text">DesignStudio</span>
+                </div>
+                <p class="footer__text">Создаем дизайн, который работает на ваш бизнес</p>
+            </div>
+            <div class="footer__section">
+                <h4 class="footer__title">Навигация</h4>
+                <ul class="footer__list">
+                    <li class="footer__item"><a class="footer__link" href="index.html">Главная</a></li>
+                    <li class="footer__item"><a class="footer__link" href="about.html">О нас</a></li>
+                    <li class="footer__item"><a class="footer__link" href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer__section">
+                <h4 class="footer__title">Контакты</h4>
+                <p class="footer__text">info@designstudio.ru</p>
+                <p class="footer__text">+7 (999) 123-45-67</p>
+            </div>
+            <div class="footer__section">
+                <h4 class="footer__title">Социальные сети</h4>
+                <div class="social footer__social">
+                    <a class="social__link" href="#">VK</a>
+                    <a class="social__link" href="#">TG</a>
+                    <a class="social__link" href="#">IG</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p class="footer__copyright">© 2025 DesignStudio. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
